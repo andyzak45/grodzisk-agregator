@@ -1,5 +1,5 @@
 {
- "run": "2026-11-29T23:59:48+01:00",
+ "run": "2026-11-30T17:38:27+01:00",
  "sources": {
   "um-aktualnosci": {
    "ok": true,
@@ -18,7 +18,7 @@
   "twoje-miasto": {
    "ok": true,
    "found": 15,
-   "new": 7
+   "new": 8
   },
   "grodziskinfo": {
    "ok": true,
@@ -28,7 +28,7 @@
   "wpr24": {
    "ok": true,
    "found": 6,
-   "new": 1
+   "new": 4
   },
   "centrum-kultury": {
    "ok": true,
@@ -36,14 +36,13 @@
    "new": 0
   },
   "grodzisknews": {
-   "ok": true,
-   "found": 15,
-   "new": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "bogoria": {
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   "strefa-ruchu": {
    "ok": true,
