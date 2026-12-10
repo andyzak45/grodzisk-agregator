@@ -1,15 +1,15 @@
 {
- "run": "2026-12-09T19:43:55+01:00",
+ "run": "2026-12-10T21:38:18+01:00",
  "sources": {
   "um-aktualnosci": {
    "ok": true,
    "found": 9,
-   "new": 1
+   "new": 2
   },
   "policja": {
    "ok": true,
-   "found": 9,
-   "new": 0
+   "found": 8,
+   "new": 1
   },
   "grodziski24": {
    "ok": false,
@@ -18,17 +18,17 @@
   "twoje-miasto": {
    "ok": true,
    "found": 15,
-   "new": 8
+   "new": 2
   },
   "grodziskinfo": {
    "ok": true,
    "found": 15,
-   "new": 0
+   "new": 2
   },
   "wpr24": {
    "ok": true,
-   "found": 5,
-   "new": 4
+   "found": 6,
+   "new": 6
   },
   "centrum-kultury": {
    "ok": true,
@@ -43,7 +43,7 @@
   "bogoria": {
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   "strefa-ruchu": {
    "ok": true,
