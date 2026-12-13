@@ -1,5 +1,5 @@
 {
- "run": "2026-12-12T21:28:07+01:00",
+ "run": "2026-12-13T20:44:47+01:00",
  "sources": {
   "um-aktualnosci": {
    "ok": true,
@@ -23,12 +23,12 @@
   "grodziskinfo": {
    "ok": true,
    "found": 15,
-   "new": 1
+   "new": 0
   },
   "wpr24": {
    "ok": true,
    "found": 6,
-   "new": 2
+   "new": 3
   },
   "centrum-kultury": {
    "ok": true,
