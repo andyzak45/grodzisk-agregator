@@ -1,10 +1,10 @@
 {
- "run": "2026-12-13T20:44:47+01:00",
+ "run": "2026-12-14T23:00:19+01:00",
  "sources": {
   "um-aktualnosci": {
    "ok": true,
    "found": 9,
-   "new": 1
+   "new": 0
   },
   "policja": {
    "ok": true,
@@ -18,7 +18,7 @@
   "twoje-miasto": {
    "ok": true,
    "found": 15,
-   "new": 0
+   "new": 1
   },
   "grodziskinfo": {
    "ok": true,
@@ -28,7 +28,7 @@
   "wpr24": {
    "ok": true,
    "found": 6,
-   "new": 3
+   "new": 6
   },
   "centrum-kultury": {
    "ok": true,
@@ -38,12 +38,12 @@
   "grodzisknews": {
    "ok": true,
    "found": 15,
-   "new": 5
+   "new": 6
   },
   "bogoria": {
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   "strefa-ruchu": {
    "ok": true,
@@ -58,7 +58,7 @@
   "zwik": {
    "ok": true,
    "found": 15,
-   "new": 0
+   "new": 1
   },
   "okinawa": {
    "ok": true,
