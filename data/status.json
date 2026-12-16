@@ -1,14 +1,9 @@
 {
- "run": "2026-12-16T01:56:50+01:00",
+ "run": "2026-12-16T16:50:06+01:00",
  "sources": {
   "um-aktualnosci": {
    "ok": true,
    "found": 9,
-   "new": 0
-  },
-  "kryzysowe": {
-   "ok": true,
-   "found": 5,
    "new": 0
   },
   "policja": {
@@ -25,15 +20,10 @@
    "found": 15,
    "new": 2
   },
-  "przeglad-regionalny": {
-   "ok": true,
-   "found": 15,
-   "new": 11
-  },
   "grodziskinfo": {
    "ok": true,
    "found": 15,
-   "new": 0
+   "new": 1
   },
   "wpr24": {
    "ok": true,
@@ -45,24 +35,14 @@
    "found": 6,
    "new": 0
   },
-  "mediateka": {
-   "ok": true,
-   "found": 5,
-   "new": 1
-  },
   "grodzisknews": {
    "ok": true,
    "found": 15,
-   "new": 7
+   "new": 5
   },
   "bogoria": {
    "ok": true,
    "found": 10,
-   "new": 0
-  },
-  "budo": {
-   "ok": true,
-   "found": 9,
    "new": 0
   },
   "strefa-ruchu": {
@@ -70,121 +50,20 @@
    "found": 4,
    "new": 0
   },
-  "tenis-kozerki": {
-   "ok": true,
-   "found": 6,
-   "new": 0
-  },
-  "ngo": {
-   "ok": true,
-   "found": 10,
-   "new": 1
-  },
   "solectwa": {
    "ok": true,
    "found": 8,
    "new": 0
   },
-  "gpa": {
-   "ok": true,
-   "found": 0,
-   "new": 0,
-   "uwaga": "strona odpowiada, ale parser nie znalazł wpisów",
-   "diag": {
-    "bajty": 33370,
-    "article": 0,
-    "naglowki": 10,
-    "feed": false,
-    "tytul": "Archiwum aktualności: Wszystkie kategorie -            Grodziskie Przewozy Autob",
-    "tekst": "Archiwum aktualności: Wszystkie kategorie - Grodziskie Przewozy Autobusowe Przejdź do treści strony Przejdź do menu głównego Przejdź do wyszukiwarki Archiwum ak"
-   }
-  },
   "zwik": {
    "ok": true,
    "found": 15,
-   "new": 2
+   "new": 0
   },
   "okinawa": {
    "ok": true,
    "found": 1,
    "new": 0
-  },
-  "parafia-mbnp": {
-   "ok": true,
-   "found": 1,
-   "new": 1
-  },
-  "parafia-przemienienia": {
-   "ok": true,
-   "found": 14,
-   "new": 1
-  },
-  "parafia-mb": {
-   "ok": true,
-   "found": 1,
-   "new": 0
-  },
-  "dworek-chelmonskiego": {
-   "ok": true,
-   "found": 8,
-   "new": 4
-  },
-  "gospodarka-odpadow": {
-   "ok": true,
-   "found": 7,
-   "new": 0
-  },
-  "inwestycje": {
-   "ok": true,
-   "found": 10,
-   "new": 1
-  },
-  "strefa-biznesu": {
-   "ok": true,
-   "found": 0,
-   "new": 0,
-   "uwaga": "strona odpowiada, ale parser nie znalazł wpisów",
-   "diag": {
-    "bajty": 524102,
-    "article": 1,
-    "naglowki": 13,
-    "feed": true,
-    "tytul": "Biznes Grodzisk - Portal dla Przedsiębiorców | Gmina Grodzisk",
-    "tekst": "Biznes Grodzisk - Portal dla Przedsiębiorców | Gmina Grodzisk Przejdź do treści Menu Menu ☰ MENU CoWork Przydatne linki Kontakt Ważna informacja dla nowych prze"
-   }
-  },
-  "szpital-zachodni": {
-   "ok": true,
-   "found": 3,
-   "new": 0
-  },
-  "powiat": {
-   "ok": true,
-   "found": 10,
-   "new": 1
-  },
-  "straz-pozarna": {
-   "ok": true,
-   "found": 0,
-   "new": 0,
-   "uwaga": "strona odpowiada, ale parser nie znalazł wpisów",
-   "diag": {
-    "bajty": 37810,
-    "article": 1,
-    "naglowki": 6,
-    "feed": false,
-    "tytul": "Aktualności - Komenda Powiatowa Państwowej Straży Pożarnej w Grodzisku Mazowieck",
-    "tekst": "Aktualności - Komenda Powiatowa Państwowej Straży Pożarnej w Grodzisku Mazowieckim - Portal Gov.pl Przejdź do sekcji Kontakt Przejdź do sekcji Stopka gov.pl Log"
-   }
-  },
-  "koleje-mazowieckie": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "pogon-grodzisk": {
-   "ok": true,
-   "found": 15,
-   "new": 5
   }
  }
 }
