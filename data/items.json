@@ -29,6 +29,74 @@
   "neutral": true
  },
  {
+  "id": "6f597c1b092b",
+  "title": "Nowa trybuna na 2014 miejsc. Umowa podpisana",
+  "url": "https://grodziskinfo.pl/nowa-trybuna-na-2014-miejsc-umowa-podpisana/",
+  "source": "Grodzisk INFO",
+  "source_id": "grodziskinfo",
+  "first_seen": "2026-12-19",
+  "published": "2026-12-19",
+  "kind": "inw",
+  "place": "okolica",
+  "when": null,
+  "event_iso": null,
+  "tkey": "d2162283e47a",
+  "opis_proba": "v3",
+  "text": "W Grodzisku Mazowieckim podpisano umowę na budowę nowej trybuny na 2014 miejsc na Stadionie Miejskim. Inwestycja o wartości ponad 33,1 miliona złotych ma zostać zrealizowana w ciągu maksymalnie 24 miesięcy.",
+  "opis_auto": true,
+  "tytul": "Podpisano umowę na budowę nowej trybuny na Stadionie Miejskim",
+  "tytul_proba": true
+ },
+ {
+  "id": "e132e179ba61",
+  "title": "Wspólne kolędowanie i zwiedzanie USC w Pruszkowie",
+  "url": "https://wpr24.pl/wspolne-koledowanie-i-zwiedzanie-usc-w-pruszkowie/",
+  "source": "WPR24",
+  "source_id": "wpr24",
+  "first_seen": "2026-12-19",
+  "published": "2026-12-19",
+  "kind": "inne",
+  "place": "Pruszków",
+  "when": "20.12",
+  "event_iso": "2026-12-20",
+  "tkey": "41f2de2ad830"
+ },
+ {
+  "id": "04d126567ebe",
+  "title": "Nowe kąciki sensoryczne w żabiowolskim żłobku. Pomogą maluchom w wyciszeniu i rozwoju",
+  "url": "https://grodzisknews.pl/nowe-kaciki-sensoryczne-w-zabiowolskim-zlobku-pomoga-maluchom-w-wyciszeniu-i-rozwoju/",
+  "source": "GrodziskNews",
+  "source_id": "grodzisknews",
+  "first_seen": "2026-12-19",
+  "published": "2026-12-19",
+  "kind": "inne",
+  "place": "Grodzisk Mazowiecki",
+  "when": null,
+  "event_iso": null,
+  "tkey": "fcd3ce5c0ce0",
+  "opis_proba": "v3",
+  "poza_okolica": true
+ },
+ {
+  "id": "e6dc41ca416b",
+  "title": "Co grają w grodziskich kinach przed świętami?",
+  "url": "https://grodzisknews.pl/co-graja-w-grodziskich-kinach-przed-swietami/",
+  "source": "GrodziskNews",
+  "source_id": "grodzisknews",
+  "first_seen": "2026-12-19",
+  "published": "2026-12-19",
+  "kind": "inne",
+  "place": "Grodzisk Mazowiecki",
+  "when": null,
+  "event_iso": null,
+  "tkey": "2dff4bb78f63",
+  "opis_proba": "v3",
+  "text": "W kinie Centrum Kultury oraz kinie Wolność w Grodzisku Mazowieckim wyświetlane są przed świętami blockbustery, filmy animowane, komediedramat oraz nowa wersja opowieści o Drakuli. Seanse zaplanowano na grudniowe weekendy oraz dni powszednie.",
+  "opis_auto": true,
+  "tytul": "Świąteczny repertuar grodziskich kin przed świętami w grudniu",
+  "tytul_proba": true
+ },
+ {
   "id": "005c99029fdf",
   "title": "Grodziscy wywiadowcy eliminują z ruchu nietrzeźwych kierowców",
   "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/155141,Grodziscy-wywiadowcy-eliminuja-z-ruchu-nietrzezwych-kierowcow.html",
@@ -228,7 +296,10 @@
   "text": "Władze Grodziska Mazowieckiego zawarły umowę na rozbudowę stadionu miejskiego za ponad 33,1 miliona złotych. Inwestycja obejmuje budowę zadaszonej trybuny na 2014 miejsc oraz obiektu kasowego, a prace potrwają do 24 miesięcy.",
   "opis_auto": true,
   "tytul": "Nowa zadaszona trybuna powstanie na Stadionie Miejskim w Grodzisku Mazowieckim",
-  "tytul_proba": true
+  "tytul_proba": true,
+  "also": [
+   "Grodzisk Twoje Miasto"
+  ]
  },
  {
   "id": "488f2623b56e",
