@@ -1,10 +1,19 @@
 {
- "run": "2026-12-19T16:42:29+01:00",
+ "run": "2026-12-19T21:03:05+01:00",
  "sources": {
   "um-aktualnosci": {
    "ok": true,
-   "found": 9,
-   "new": 0
+   "found": 0,
+   "new": 0,
+   "uwaga": "strona odpowiada, ale parser nie znalazł wpisów",
+   "diag": {
+    "bajty": 11880,
+    "article": 0,
+    "naglowki": 0,
+    "feed": true,
+    "tytul": "Proszę czekać…",
+    "tekst": "Proszę czekać… Loader Proszę czekać na weryfikację żądania…"
+   }
   },
   "policja": {
    "ok": true,
@@ -16,14 +25,13 @@
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "twoje-miasto": {
-   "ok": true,
-   "found": 15,
-   "new": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "grodziskinfo": {
    "ok": true,
    "found": 15,
-   "new": 1
+   "new": 0
   },
   "wpr24": {
    "ok": true,
@@ -31,19 +39,17 @@
    "new": 1
   },
   "centrum-kultury": {
-   "ok": true,
-   "found": 6,
-   "new": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "grodzisknews": {
    "ok": true,
    "found": 15,
-   "new": 2
+   "new": 1
   },
   "bogoria": {
-   "ok": true,
-   "found": 10,
-   "new": 0
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   "strefa-ruchu": {
    "ok": true,
@@ -52,8 +58,17 @@
   },
   "solectwa": {
    "ok": true,
-   "found": 8,
-   "new": 0
+   "found": 0,
+   "new": 0,
+   "uwaga": "strona odpowiada, ale parser nie znalazł wpisów",
+   "diag": {
+    "bajty": 11999,
+    "article": 0,
+    "naglowki": 0,
+    "feed": false,
+    "tytul": "Proszę czekać…",
+    "tekst": "Proszę czekać… Loader Proszę czekać na weryfikację żądania…"
+   }
   },
   "zwik": {
    "ok": true,
