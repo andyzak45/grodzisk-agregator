@@ -95,6 +95,36 @@
   "poza_okolica": true
  },
  {
+  "id": "59a13bbd83b1",
+  "title": "Bezpłatny program wsparcia psychicznego dla kobiet z doświadczeniem choroby nowotworowej",
+  "url": "https://wpr24.pl/bezplatny-program-wsparcia-psychicznego-dla-kobiet-z-doswiadczeniem-choroby-nowotworowej/",
+  "source": "WPR24",
+  "source_id": "wpr24",
+  "first_seen": "2026-12-20",
+  "published": "2026-12-20",
+  "kind": "inne",
+  "place": "okolica",
+  "when": null,
+  "event_iso": null,
+  "tkey": "36dd6576c079"
+ },
+ {
+  "id": "60a84e359b86",
+  "title": "Jaktorów ma budżet na 2027 rok",
+  "url": "https://grodzisknews.pl/jaktorow-ma-budzet-na-2027-rok/",
+  "source": "GrodziskNews",
+  "source_id": "grodzisknews",
+  "first_seen": "2026-12-20",
+  "published": "2026-12-20",
+  "kind": "inw",
+  "place": "Jaktorów",
+  "when": null,
+  "event_iso": null,
+  "tkey": "7baea9317c6c",
+  "opis_proba": "v3",
+  "poza_okolica": true
+ },
+ {
   "id": "c4ac31a11a5e",
   "title": "Widzisz zaniedbane zwierzę? Reaguj. Sprawdź, gdzie zgłaszać przypadki złego traktowania",
   "url": "https://wpr24.pl/widzisz-zaniedbane-zwierze-reaguj-sprawdz-gdzie-zglaszac-przypadki-zlego-traktowania/",
